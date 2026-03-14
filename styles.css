@@ -1,0 +1,121 @@
+html {
+    font-size: 62.5%;
+}
+
+body {
+    min-height: 100vh;
+    display: grid;
+    place-content: center;
+    background-color: white;
+    justify-items: center;
+}
+
+main {
+    width: 30rem;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+    color: hsl(234, 12%, 34%);
+}
+
+header, section {
+    width: 20rem;
+}
+
+header {
+    text-align: center;
+}
+
+.first-header {
+    font-family: "Poppins", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    margin-bottom: 0;
+    font-size: 1.6rem;
+}
+
+.subheading {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    margin-top: 0;
+    margin-bottom: 0.8rem;
+    font-size: 1.6rem;
+}
+
+header p {
+    margin-top: 0.5rem;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1rem;
+}
+
+section {
+    height: 14.8rem;
+    border-radius: 5px;
+    margin-bottom: 2rem;
+    box-shadow: 1px 3px 4px 1px rgb(231, 228, 228);
+    padding: 0 2rem 0 2rem;
+    box-sizing: border-box;
+}
+
+section h3 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1.2rem;
+    margin-bottom: 0;
+}
+
+section p {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+}
+
+.supervisor {
+    border-top: 3px solid  hsl(180, 62%, 55%);
+    background-image: url(./images/icon-supervisor.svg);
+    background-repeat: no-repeat;
+    background-position: 90% 80%;
+    background-size: 20%;
+}
+
+.team {
+    border-top: 3px solid  hsl(0, 78%, 62%);
+    background-image: url(./images/icon-team-builder.svg);
+    background-repeat: no-repeat;
+    background-position: 90% 80%;
+    background-size: 20%;
+}
+
+.karma {
+    border-top: 3px solid  hsl(34, 97%, 64%);
+    background-image: url(./images/icon-karma.svg);
+    background-repeat: no-repeat;
+    background-position: 90% 80%;
+    background-size: 20%;
+}
+
+.calculator {
+    border-top: 3px solid  hsl(212, 86%, 64%);
+    background-image: url(./images/icon-calculator.svg);
+    background-repeat: no-repeat;
+    background-position: 90% 80%;
+    background-size: 20%;
+    margin-bottom: 0;
+}
+
+footer { 
+    font-size: 1.1rem; 
+    text-align: center;
+    width: 15rem;
+    margin-top: 0;
+}
+
+footer a { 
+    color: hsl(228, 45%, 44%); 
+}
